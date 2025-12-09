@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreedharan Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin: 0; overflow-x: hidden; background: #0f172a; color: white; }
+    canvas#bgCanvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+    .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 1rem; padding: 1.5rem; }
+    .gradient-text { background: linear-gradient(90deg, #ec4899, #8b5cf6, #06b6d4, #f59e0b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .btn-gradient { background: linear-gradient(90deg, #ec4899, #8b5cf6, #06b6d4); }
+    .btn-gradient:hover { background: linear-gradient(90deg, #06b6d4, #f59e0b, #ec4899); }
+  </style>
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/10 backdrop-blur border-b border-white/20">
+    <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
+      <a href="#home" class="font-semibold tracking-tight text-white">SHREEDHARAN T</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-cyan-300">About</a>
+        <a href="#skills" class="hover:text-cyan-300">Skills</a>
+        <a href="#projects" class="hover:text-cyan-300">Projects</a>
+        <a href="#education" class="hover:text-cyan-300">Education</a>
+        <a href="#internship" class="hover:text-cyan-300">Internship</a>
+        <a href="#certifications" class="hover:text-cyan-300">Certifications</a>
+        <a href="#achievements" class="hover:text-cyan-300">Achievements</a>
+        <a href="#contact" class="hover:text-cyan-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="max-w-6xl mx-auto px-4 pt-20 pb-16 text-center" data-aos="fade-up">
+    <h1 class="text-5xl md:text-7xl font-bold gradient-text">SHREEDHARAN T</h1>
+    <p class="mt-4 text-lg text-gray-200">Student • Frontend & App Developer</p>
+    <p class="mt-6 max-w-2xl mx-auto text-gray-300">
+      Dedicated and results-oriented student seeking a challenging role in the technology industry to leverage academic knowledge and contribute to innovative solutions.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a href="https://www.linkedin.com/in/shreedharan-t" target="_blank" class="px-6 py-2 rounded-full btn-gradient text-white flex items-center gap-2"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://github.com/SHREEDHARANT" target="_blank" class="px-6 py-2 rounded-full btn-gradient text-white flex items-center gap-2"><i class="fab fa-github"></i> GitHub</a>
+      <a href="#contact" class="px-6 py-2 rounded-full btn-gradient text-white flex items-center gap-2"><i class="fa fa-envelope"></i> Contact</a>
+      <!-- Resume Button (View + Download) -->
+      <a href="SHREEDHARAN_Resume.pdf" target="_blank" download="Shreedharan_Resume" class="px-6 py-2 rounded-full btn-gradient text-white flex items-center gap-2">
+        <i class="fa fa-file-pdf"></i> Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-right">
+    <div class="glass">
+      <h2 class="text-3xl font-semibold mb-4 gradient-text">About</h2>
+      <p class="text-gray-200">Dedicated and results-oriented student seeking a challenging role in the technology industry to leverage academic knowledge and contribute to innovative solutions.</p>
+      <h3 class="mt-6 font-semibold text-purple-300">Areas of Interest</h3>
+      <div class="flex flex-wrap gap-2 mt-3">
+        <span class="px-3 py-1 rounded-full bg-pink-500/30">Web Development (Frontend)</span>
+        <span class="px-3 py-1 rounded-full bg-purple-500/30">App Development (Flutter)</span>
+        <span class="px-3 py-1 rounded-full bg-cyan-500/30">Business Analyst</span>
+        <span class="px-3 py-1 rounded-full bg-indigo-500/30">Digital Marketing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 py-16 text-center" data-aos="zoom-in">
+    <h2 class="text-3xl font-semibold mb-8 gradient-text">Skills</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass"><h3 class="font-semibold mb-3">Technical</h3><p>C, Java, HTML, CSS, MySQL, JavaScript, Django REST, Bootstrap, PHP</p></div>
+      <div class="glass"><h3 class="font-semibold mb-3">Tools</h3><p>VS Code, NetBeans, Sublime Text</p></div>
+      <div class="glass"><h3 class="font-semibold mb-3">Soft Skills</h3><p>Time Management, Teamwork, Adaptability</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-left">
+    <h2 class="text-3xl font-semibold mb-8 text-center gradient-text">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass hover:scale-105 transition-transform"><h3 class="font-semibold">Hospital Management System</h3><p class="text-sm text-gray-300">3 months</p><p class="mt-2">Website for hospital info, doctor booking and approvals.</p></div>
+      <div class="glass hover:scale-105 transition-transform"><h3 class="font-semibold">Global Landscape Explorer</h3><p class="text-sm text-gray-300">3 months</p><p class="mt-2">Website showcasing places with interactive maps & images.</p></div>
+      <div class="glass hover:scale-105 transition-transform"><h3 class="font-semibold">Food Restaurant Management System</h3><p class="text-sm text-gray-300">1 month</p><p class="mt-2">System for orders, inventory, customers and billing.</p></div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-up">
+    <div class="glass">
+      <h2 class="text-3xl font-semibold mb-6 gradient-text">Education</h2>
+      <ul class="space-y-3">
+        <li>B.Tech IT – Dr. MCET, Pollachi (CGPA: 8.07 upto V Sem)</li>
+        <li>HSC – Kongunadu Matric School (76.8%)</li>
+        <li>SSLC – Kongunadu Matric School (80.8%)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section id="internship" class="max-w-6xl mx-auto px-4 py-16" data-aos="zoom-in">
+    <div class="glass">
+      <h2 class="text-3xl font-semibold mb-6 gradient-text">Internship</h2>
+      <p><b>Profenaa Technologies, Pollachi</b> – 15 days</p>
+      <p class="mt-2">Gained practical skills in HTML, CSS and workflow exposure.</p>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-right">
+    <div class="glass">
+      <h2 class="text-3xl font-semibold mb-6 gradient-text">Certifications</h2>
+      <ul class="list-disc pl-6 space-y-2 text-gray-200">
+        <li>Introduction to Industry 4.0 and IIoT – NPTEL</li>
+        <li>Java – Spoken Tutorial (IBM)</li>
+        <li>UI/UX for Beginners – Great Learning</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-left">
+    <div class="glass">
+      <h2 class="text-3xl font-semibold mb-6 gradient-text">Achievements</h2>
+      <ul class="list-disc pl-6 space-y-2 text-gray-200">
+        <li>2nd Prize – Paper Presentation (KCET)</li>
+        <li>3rd Place – Technical Quiz, DHRUVA 2024 (KCET)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-16" data-aos="zoom-in">
+    <div class="glass">
+      <h2 class="text-3xl font-semibold mb-6 text-center gradient-text">Contact</h2>
+      <p><i class="fa fa-envelope"></i> shreedharan5525@gmail.com</p>
+      <p><i class="fa fa-phone"></i> +91 7708838578</p>
+      <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/shreedharan-t" target="_blank">LinkedIn</a></p>
+      <p><i class="fab fa-github"></i> <a href="https://github.com/SHREEDHARANT" target="_blank">GitHub</a></p>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-sm text-gray-400">
+    © 2025 SHREEDHARAN T. Built with HTML.
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, easing: 'ease-out-cubic', once: true });
+
+    // Colorful particle background
+    const canvas = document.getElementById('bgCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    const colors = ['#06b6d4','#8b5cf6','#ec4899','#f59e0b','#10b981'];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.radius = Math.random() * 3 + 1;
+        this.vx = Math.random() * 1 - 0.5;
+        this.vy = Math.random() * 1 - 0.5;
+        this.color = colors[Math.floor(Math.random() * colors.length)];
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+        ctx.fillStyle = this.color;
+        ctx.fill();
+      }
+      update() {
+        this.x += this.vx;
+        this.y += this.vy;
+        if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+        this.draw();
+      }
+    }
+
+    function init() {
+      particles = [];
+      for (let i = 0; i < 120; i++) particles.push(new Particle());
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => p.update());
+      requestAnimationFrame(animate);
+    }
+
+    init();
+    animate();
+  </script>
+</body>
+</html>
